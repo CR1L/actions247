@@ -46,3 +46,5 @@ dl.kv{display:grid;grid-template-columns:200px 1fr;gap:6px 14px;margin:0}dl.kv d
 .news button{background:var(--acc);border:0;font-weight:700;padding:10px 16px;border-radius:8px;cursor:pointer}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0;color:var(--mut);font-size:13px}
 @media(max-width:900px){.grid{grid-template-columns:1fr}.hide-m{display:none}}
+.news .consent{flex-basis:100%;display:flex;gap:8px;align-items:flex-start;color:var(--mut);font-size:13px;cursor:pointer}
+.news .consent input{flex:none;min-width:0;width:auto;margin-top:3px}
