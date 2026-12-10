@@ -1,0 +1,32 @@
+{
+  "newsletter": {
+    "mode": null,
+    "form_action": "",
+    "email_field": "email",
+    "hidden_fields": {},
+    "iframe_src": "",
+    "provider_name": ""
+  },
+  "affiliates": {
+    "Kraken": {
+      "url": "", "owner_approved": false,
+      "official_url": "https://www.kraken.com/",
+      "allowed_hosts": ["kraken.com", "kraken.pxf.io"],
+      "legal_fr": "Services sur crypto-actifs : Payward Europe Solutions Limited, agréée MiCA (Banque centrale d'Irlande). Actions tokenisées (xStocks) : Payward Europe Digital Solutions (CY) Limited, entreprise d'investissement agréée MiFID II (CySEC). Un questionnaire d'adéquation est obligatoire pour les clients de l'EEE. Vérifiez l'agrément sur le registre de l'ESMA.",
+      "legal_en": "Crypto-asset services: Payward Europe Solutions Limited, MiCA-authorised (Central Bank of Ireland). Tokenized stocks (xStocks): Payward Europe Digital Solutions (CY) Limited, MiFID II investment firm (CySEC). An appropriateness questionnaire is mandatory for EEA clients. Check the authorisation on the ESMA register."
+    },
+    "OKX": {
+      "url": "", "owner_approved": false,
+      "official_url": "https://www.okx.com/en-eu",
+      "allowed_hosts": ["okx.com"],
+      "legal_fr": "Services sur crypto-actifs : OKX Europe Limited, agréée MiCA (MFSA, Malte). Actions tokenisées : OKX Europe Markets Limited, entreprise d'investissement agréée MiFID II (MFSA). Un test d'adéquation est obligatoire dans l'EEE. Vérifiez l'agrément sur le registre de l'ESMA.",
+      "legal_en": "Crypto-asset services: OKX Europe Limited, MiCA-authorised (MFSA, Malta). Tokenized stocks: OKX Europe Markets Limited, MiFID II investment firm (MFSA). An appropriateness assessment is mandatory in the EEA. Check the authorisation on the ESMA register."
+    },
+    "Bitpanda": {
+      "url": "", "owner_approved": false,
+      "official_url": "https://www.bitpanda.com/",
+      "allowed_hosts": ["bitpanda.com"],
+      "legal_fr": "", "legal_en": ""
+    }
+  }
+}

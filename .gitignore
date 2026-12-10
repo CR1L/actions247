@@ -17,3 +17,10 @@ screenshots/
 newsletter/*.md
 .venv/
 __pycache__/
+site/populaires.html
+site/kraken.html
+site/okx.html
+site/nouveautes.html
+site/confidentialite.html
+site/partenaires.html
+site/guide/
