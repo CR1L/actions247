@@ -272,8 +272,8 @@ def build(lang):
     """
     home_title = bi("Actions tokenisées : acheter Tesla, Nvidia… en token (xStocks, Ondo) depuis l'Europe | Actions 24/7",
                     "Tokenized stocks: buy Tesla, Nvidia… as tokens (xStocks, Ondo) from Europe | Actions 24/7")
-    home_desc = bi(f"Les {C['assets']} actions américaines tokenisées (xStocks, Ondo) : prix 24h/24, écart avec la vraie action, émetteur, et où les acheter depuis l'UE (Kraken, OKX). Mis à jour toutes les 4 heures.",
-                   f"All {C['assets']} tokenized US stocks (xStocks, Ondo): 24/7 prices, gap to the real share, issuer, and where to buy them from the EU (Kraken, OKX). Updated every 4 hours.")
+    home_desc = bi(f"Les {C['assets']} actions américaines tokenisées (xStocks, Ondo) : prix 24h/24, écart avec la vraie action, émetteur, et où les acheter depuis l'UE (Kraken, OKX). Données actualisées plusieurs fois par jour.",
+                   f"All {C['assets']} tokenized US stocks (xStocks, Ondo): 24/7 prices, gap to the real share, issuer, and where to buy them from the EU (Kraken, OKX). Data refreshed several times a day.")
     website_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Actions 24/7", "url": url_for(LANG, ""),
                   "inLanguage": LANG, "description": home_desc, "publisher": PUBLISHER}
     dataset_ld = {"@context": "https://schema.org", "@type": "Dataset",
@@ -353,6 +353,7 @@ def build(lang):
     <div class="card"><h2>{bi("Contrats","Contracts")}</h2><ul class="small" style="padding-left:18px">{deps}</ul>
     <p class="small">{bi("Vérifiez toujours l'adresse sur le site de l'émetteur avant toute opération.","Always verify the address on the issuer's site before any transaction.")}</p></div>
     </div></div>
+    <p class="small">{bi("Pour aller plus loin", "Read more")} : <a href="{P()}guide/acheter-actions-tokenisees.html">{bi("comment acheter une action tokenisée depuis la France", "how to buy a tokenized stock from France")}</a> · <a href="{P()}guide/xstocks-vs-ondo.html">{bi("xStocks ou Ondo", "xStocks vs Ondo")}</a> · <a href="{P()}guide/kraken-vs-okx.html">{bi("Kraken ou OKX", "Kraken vs OKX")}</a> · <a href="{P()}populaires.html">{bi("les plus recherchées", "most searched")}</a></p>
     {newsletter_block(compact=True)}
     """
         famshort = "xStocks" if fam == "xStocks" else "Ondo"
